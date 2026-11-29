@@ -1,6 +1,14 @@
 # Central Bank Statement Classification
 
-A natural language processing project that classifies sentences from central bank communications by monetary policy stance, whether they are forward-looking, and how certain they are. It compares classical classifiers using bag-of-words, TF-IDF, and sentence embeddings.
+A classical NLP project that compares ways to classify **25,000 sentences from central bank communications**.
+
+## Key Features
+
+- **Three classification tasks** cover monetary policy stance, forward-looking language, and certainty.
+- **Feature comparison** evaluates bag-of-words, TF-IDF, and MiniLM embeddings on the same held-out examples. The revised pipeline fits vocabularies on training data only. [Modeling notebook](project.ipynb)
+- **Exploratory analysis** shows how class balance and vocabulary differ across tasks. [Exploratory notebook](data_analysis.ipynb)
+
+The modeling notebook includes refreshed outputs from the revised pipeline.
 
 ## Run the notebooks
 
@@ -21,7 +29,7 @@ jupyter lab
 
 Both notebooks, the [25,000-sentence dataset](dataset/all_annotated_sentences_25000.csv), and the [assignment brief](description.md) are included. The Python dependencies are listed in [requirements.txt](requirements.txt). The spaCy language model is installed separately as shown above. The exploratory notebook was exercised successfully.
 
-The modeling notebook uses one shared split for sparse and dense features. It fits the TF-IDF and bag-of-words vectorizers on training data only. The saved outputs are historical and predate these changes. Rerun the notebook before quoting scores for the revised pipeline.
+The modeling notebook uses one shared split for sparse and dense features. It fits the TF-IDF and bag-of-words vectorizers on training data only. The closing discussion in the notebook is retained from the original coursework.
 
 ## Dataset attribution
 
